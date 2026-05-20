@@ -1,0 +1,109 @@
+<?xml version="1.0"?>
+<robot name="cf0" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  
+  <link name="odom"/>
+  
+  <link name="cf0/body">
+    <inertial>
+      <mass value="0.025"/>
+      <origin xyz="0 0 0.01743" rpy="0 0 0"/>
+      <inertia ixx="1.6571710e-05" ixy="8.30806e-07" ixz="7.18277e-07" 
+               iyy="1.6655602e-05" iyz="1.800197e-06" izz="2.9261652e-05"/>
+    </inertial>
+    
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.05" length="0.03"/>
+      </geometry>
+      <material name="grey">
+        <color rgba="0.5 0.5 0.5 1"/>
+      </material>
+    </visual>
+    
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.1 0.1 0.03485"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- Joint connecting odom to body -->
+  <joint name="odom_to_body" type="floating">
+    <parent link="odom"/>
+    <child link="cf0/body"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Motor arms visualization -->
+  <link name="cf0/motor_front_right">
+    <visual>
+      <geometry>
+        <cylinder radius="0.005" length="0.04"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+  </link>
+
+  <link name="cf0/motor_front_left">
+    <visual>
+      <geometry>
+        <cylinder radius="0.005" length="0.04"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+  </link>
+
+  <link name="cf0/motor_back_right">
+    <visual>
+      <geometry>
+        <cylinder radius="0.005" length="0.04"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+  </link>
+
+  <link name="cf0/motor_back_left">
+    <visual>
+      <geometry>
+        <cylinder radius="0.005" length="0.04"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+  </link>
+
+  <!-- Joints connecting motors to body -->
+  <joint name="cf0/body_to_motor_fr" type="fixed">
+    <parent link="cf0/body"/>
+    <child link="cf0/motor_front_right"/>
+    <origin xyz="0.045 -0.045 0" rpy="0 0 0"/>
+  </joint>
+
+  <joint name="cf0/body_to_motor_fl" type="fixed">
+    <parent link="cf0/body"/>
+    <child link="cf0/motor_front_left"/>
+    <origin xyz="0.045 0.045 0" rpy="0 0 0"/>
+  </joint>
+
+  <joint name="cf0/body_to_motor_br" type="fixed">
+    <parent link="cf0/body"/>
+    <child link="cf0/motor_back_right"/>
+    <origin xyz="-0.045 -0.045 0" rpy="0 0 0"/>
+  </joint>
+
+  <joint name="cf0/body_to_motor_bl" type="fixed">
+    <parent link="cf0/body"/>
+    <child link="cf0/motor_back_left"/>
+    <origin xyz="-0.045 0.045 0" rpy="0 0 0"/>
+  </joint>
+
+</robot>

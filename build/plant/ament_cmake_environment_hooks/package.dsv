@@ -1,0 +1,4 @@
+source;share/plant/local_setup.bash
+source;share/plant/local_setup.dsv
+source;share/plant/local_setup.sh
+source;share/plant/local_setup.zsh

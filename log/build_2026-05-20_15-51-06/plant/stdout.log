@@ -1,0 +1,41 @@
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/siddhardha/drone_ws/build/plant
+-- Install configuration: ""
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/worlds
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/worlds/single_crazy_world.sdf
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/models
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/models/cf0
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/models/cf0/meshes
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/models/cf0/meshes/ccw_prop.dae
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/models/cf0/meshes/cw_prop.dae
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/models/cf0/meshes/cf2_assembly_with_props.dae
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/models/cf0/meshes/cf2_assembly.dae
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/models/cf0/model.config
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/models/cf0/model.sdf
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/config
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/config/ros_gz_bridge.yaml
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/launch
+-- Installing: /home/siddhardha/drone_ws/install/plant/share/plant/launch/spawn_crazyflie_gz.launch.py
+-- Installing: /home/siddhardha/drone_ws/install/plant/share/plant/urdf
+-- Installing: /home/siddhardha/drone_ws/install/plant/share/plant/urdf/cf0.urdf
+-- Installing: /home/siddhardha/drone_ws/install/plant/share/plant/rviz
+-- Installing: /home/siddhardha/drone_ws/install/plant/share/plant/rviz/cf0_visualization.rviz
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/lib/plant/takeoff.py
+-- Installing: /home/siddhardha/drone_ws/install/plant/lib/plant/odom_to_tf.py
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/ament_index/resource_index/package_run_dependencies/plant
+-- Installing: /home/siddhardha/drone_ws/install/plant/share/ament_index/resource_index/parent_prefix_path/plant
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/environment/ament_prefix_path.sh
+-- Installing: /home/siddhardha/drone_ws/install/plant/share/plant/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/environment/path.sh
+-- Installing: /home/siddhardha/drone_ws/install/plant/share/plant/environment/path.dsv
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/local_setup.bash
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/local_setup.sh
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/local_setup.zsh
+-- Installing: /home/siddhardha/drone_ws/install/plant/share/plant/local_setup.dsv
+-- Installing: /home/siddhardha/drone_ws/install/plant/share/plant/package.dsv
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/ament_index/resource_index/packages/plant
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/cmake/plantConfig.cmake
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/cmake/plantConfig-version.cmake
+-- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/package.xml

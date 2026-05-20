@@ -1,0 +1,41 @@
+[0.009s] Invoking command in '/home/siddhardha/drone_ws/build/plant': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/siddhardha/crazyswarm_harmonic_ws/repos/CrazySim/crazyswarm2_ws/install/crazyflie_py:/home/siddhardha/crazyflie_ws/install/crazyflie_py:/opt/ros/humble /usr/bin/cmake --build /home/siddhardha/drone_ws/build/plant -- -j16 -l16
+[0.035s] Invoked command in '/home/siddhardha/drone_ws/build/plant' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/siddhardha/crazyswarm_harmonic_ws/repos/CrazySim/crazyswarm2_ws/install/crazyflie_py:/home/siddhardha/crazyflie_ws/install/crazyflie_py:/opt/ros/humble /usr/bin/cmake --build /home/siddhardha/drone_ws/build/plant -- -j16 -l16
+[0.043s] Invoking command in '/home/siddhardha/drone_ws/build/plant': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/siddhardha/crazyswarm_harmonic_ws/repos/CrazySim/crazyswarm2_ws/install/crazyflie_py:/home/siddhardha/crazyflie_ws/install/crazyflie_py:/opt/ros/humble /usr/bin/cmake --install /home/siddhardha/drone_ws/build/plant
+[0.047s] -- Install configuration: ""
+[0.048s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/worlds
+[0.048s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/worlds/single_crazy_world.sdf
+[0.048s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/models
+[0.048s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/models/cf0
+[0.048s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/models/cf0/meshes
+[0.048s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/models/cf0/meshes/ccw_prop.dae
+[0.048s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/models/cf0/meshes/cw_prop.dae
+[0.048s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/models/cf0/meshes/cf2_assembly_with_props.dae
+[0.048s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/models/cf0/meshes/cf2_assembly.dae
+[0.048s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/models/cf0/model.config
+[0.048s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/models/cf0/model.sdf
+[0.048s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/config
+[0.048s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/config/ros_gz_bridge.yaml
+[0.048s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/launch
+[0.048s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/launch/spawn_crazyflie_gz.launch.py
+[0.048s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/urdf
+[0.048s] -- Installing: /home/siddhardha/drone_ws/install/plant/share/plant/urdf/cf0.urdf
+[0.049s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/rviz
+[0.049s] -- Installing: /home/siddhardha/drone_ws/install/plant/share/plant/rviz/cf0_visualization.rviz
+[0.049s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/lib/plant/takeoff.py
+[0.049s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/lib/plant/odom_to_tf.py
+[0.049s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/ament_index/resource_index/package_run_dependencies/plant
+[0.049s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/ament_index/resource_index/parent_prefix_path/plant
+[0.049s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/environment/ament_prefix_path.sh
+[0.049s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/environment/ament_prefix_path.dsv
+[0.049s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/environment/path.sh
+[0.049s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/environment/path.dsv
+[0.049s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/local_setup.bash
+[0.049s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/local_setup.sh
+[0.049s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/local_setup.zsh
+[0.049s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/local_setup.dsv
+[0.049s] -- Installing: /home/siddhardha/drone_ws/install/plant/share/plant/package.dsv
+[0.049s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/ament_index/resource_index/packages/plant
+[0.049s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/cmake/plantConfig.cmake
+[0.049s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/cmake/plantConfig-version.cmake
+[0.049s] -- Up-to-date: /home/siddhardha/drone_ws/install/plant/share/plant/package.xml
+[0.050s] Invoked command in '/home/siddhardha/drone_ws/build/plant' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/siddhardha/crazyswarm_harmonic_ws/repos/CrazySim/crazyswarm2_ws/install/crazyflie_py:/home/siddhardha/crazyflie_ws/install/crazyflie_py:/opt/ros/humble /usr/bin/cmake --install /home/siddhardha/drone_ws/build/plant
